@@ -104,7 +104,7 @@ That resolves the year tension without any misattribution: 1979 for the metaphor
 
 ## DONE 2026-07-25: verified against both editions and repointed
 
-Brett supplied the 1979 first edition (Anna's Archive, ISBN 9780521227278, good text layer). Now filed as `literature/ortony1979-metaphor-and-thought-1st-ed.pdf` with a `.md` beside it. Boyd's chapter sits at pdf pp. 368--420, i.e. folio = pdf page − 12.
+Brett supplied the 1979 first edition (ISBN 9780521227278, good text layer). Now filed as `literature/ortony1979-metaphor-and-thought-1st-ed.pdf` with a `.md` beside it. Boyd's chapter sits at pdf pp. 368--420, i.e. folio = pdf page − 12.
 
 Every citation was checked against both editions by locating its quoted string and reading the folio off the running head. Result: **8 citations moved to `boyd1979` with first-edition pages, 15 to `boyd1993metaphor`.** Both `main.tex` and `main-anonymous.tex` updated identically; `submission-bundle/main-anonymous.tex` deliberately left alone as a record of what was actually sent.
 
